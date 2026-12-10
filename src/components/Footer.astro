@@ -1,6 +1,6 @@
 ---
 import { getDict } from '../i18n';
-import { EMAIL, LINKEDIN_URL } from '../config';
+import { EMAIL, LINKEDIN_URL, INTERIM_MAILTO } from '../config';
 import LanguageSwitcher from './LanguageSwitcher.astro';
 
 interface Props {
@@ -13,11 +13,14 @@ interface Props {
 
 const { locale, path, alternates } = Astro.props;
 const t = getDict(locale);
+// The footer is the contact block of the Advisory and Interim pages. On Interim the email
+// link opens the Interim enquiry template; everywhere else it stays a plain address.
+const emailHref = path === '/interim/' ? INTERIM_MAILTO : `mailto:${EMAIL}`;
 ---
 
 <footer class="site-footer">
   <div class="group">
-    <a href={`mailto:${EMAIL}`} class="light link-draw" data-umami-event="Contact Click">{EMAIL}</a>
+    <a href={emailHref} class="light link-draw" data-umami-event="Contact Click">{EMAIL}</a>
     <span aria-hidden="true">·</span>
     <a href={LINKEDIN_URL} class="light link-draw" rel="me noopener" target="_blank" data-umami-event="LinkedIn Click">{t.footer.linkedin} ↗</a>
   </div>

@@ -19,7 +19,7 @@ interface Props {
   path: string;
   /** Locales in which this page exists (including the current one). */
   alternates?: string[];
-  active?: 'advisory' | 'research' | 'about' | 'contact';
+  active?: 'advisory' | 'interim' | 'research' | 'about' | 'contact';
 }
 
 const { locale, title, description, path, alternates = ['en'], active } = Astro.props;
@@ -36,10 +36,11 @@ const ldGraph: object[] = [
     '@id': personId,
     name: OWNER,
     url: SITE_URL,
-    jobTitle: 'Energy infrastructure executive and independent advisor',
+    jobTitle: 'Energy infrastructure executive, independent advisor and interim executive',
     image: `${SITE_URL}/portrait.jpg`,
     knowsAbout: [
       'Enterprise risk governance',
+      'Interim executive management',
       'Energy infrastructure',
       'Cross-border pipeline systems',
       'Asset integrity',

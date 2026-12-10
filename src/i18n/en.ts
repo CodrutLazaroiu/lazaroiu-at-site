@@ -11,6 +11,7 @@ const en: Dictionary = {
     'Vienna, Austria. Written enquiries are answered within two working days. It helps to say who you are, which organisation, and the decision you are facing.',
   nav: {
     advisory: 'Advisory',
+    interim: 'Interim',
     research: 'Research',
     about: 'About',
     contact: 'Contact',
@@ -25,9 +26,8 @@ const en: Dictionary = {
   home: {
     metaTitle: 'Ioan-Codrut Lazaroiu — Strategy, risk, and capital for irreplaceable infrastructure',
     metaDescription:
-      'Independent energy-infrastructure and risk governance advisor, Vienna. Enterprise risk governance, asset integrity, and cross-border infrastructure strategy.',
-    eyebrow: 'Independent advisory · Vienna',
-    eyebrowShort: 'Independent advisory · Vienna',
+      'Independent energy-infrastructure advisor and interim executive, Vienna. Enterprise risk governance, asset integrity, and cross-border infrastructure strategy.',
+    eyebrow: 'Advisory and interim executive mandates · Vienna',
     h1: 'Strategy, risk, and capital for irreplaceable infrastructure.',
     h1Accent: 'irreplaceable infrastructure.',
     figures: [
@@ -42,7 +42,7 @@ const en: Dictionary = {
       },
       { value: 'Europe · the Middle East · North and West Africa · Central Asia', label: 'regions' },
     ],
-    lede: 'Enterprise risk governance, asset integrity and cross-border infrastructure strategy. Twenty years of executive delivery in energy infrastructure. Now advising boards and publishing independent research.',
+    lede: 'Enterprise risk governance, asset integrity and cross-border infrastructure strategy. Twenty years of executive delivery in energy infrastructure. Now advising boards, taking interim executive mandates and publishing independent research.',
     pillars: [
       {
         num: '01',
@@ -53,13 +53,20 @@ const en: Dictionary = {
       },
       {
         num: '02',
+        title: 'Interim',
+        text: 'Executive mandates in transformation, restructuring and organisational change. In the role, with authority, for a defined period.',
+        href: '/interim/',
+        cta: '→ /interim',
+      },
+      {
+        num: '03',
         title: 'Research',
         text: 'Working papers on infrastructure, capital and risk, transformation, and behaviour in organisations and human-AI teams.',
         href: '/research/',
         cta: '→ /research',
       },
       {
-        num: '03',
+        num: '04',
         title: 'About',
         text: 'Twenty years of executive delivery across Europe, the Middle East, North and West Africa, and Central Asia.',
         href: '/about/',
@@ -107,6 +114,7 @@ const en: Dictionary = {
     eyebrow: 'Advisory',
     h1: 'Advisory',
     lede: 'Selected mandates, exclusively for boards and executive teams of energy-infrastructure operators, investors, and lenders.',
+    interimPointer: 'Where the mandate needs someone in the role, see {interim}.',
     servicesLabel: 'Services',
     services: [
       {
@@ -141,6 +149,39 @@ const en: Dictionary = {
       'Senior roles with OMV, Wood Group, Nabucco, and ILF Consulting Engineers.',
       'Selected current mandates: enterprise governance and risk transformation for a European cross-border pipeline group, alongside advisory engagements in the Middle East and Central Asia.',
     ],
+  },
+
+  interim: {
+    metaTitle: 'Interim — Ioan-Codrut Lazaroiu',
+    metaDescription:
+      'Interim executive mandates in energy and infrastructure: transformation, restructuring, operations and projects, risk and resilience. Based in Vienna.',
+    eyebrow: 'Interim',
+    h1: 'Interim',
+    lede: 'Interim executive mandates for owners, boards and investors in energy and infrastructure. In the role, with authority, for a defined period.',
+    services: [
+      {
+        num: '01',
+        title: 'Transformation executive',
+        text: 'Leads a company-wide change from mandate to handover: operating model, organisation, governance, and the programme office that delivers them.',
+      },
+      {
+        num: '02',
+        title: 'Restructuring and reorganisation',
+        text: 'Operational restructuring of a company or business unit: new structure, clear accountabilities, a lower cost base, executed with the management team in place.',
+      },
+      {
+        num: '03',
+        title: 'Operations and projects executive',
+        text: 'Runs operations, asset management and capital projects through a transition: an executive vacancy, a change of shareholder, a merger or a carve-out.',
+      },
+      {
+        num: '04',
+        title: 'Risk and resilience executive',
+        text: 'Builds or leads enterprise risk, business continuity and crisis management at executive level, across countries and regulators.',
+      },
+    ],
+    triggersLabel: 'Typical triggers',
+    triggers: 'An executive vacancy, a stalled change programme, a change of shareholder, a merger or carve-out, the aftermath of an incident.',
   },
 
   research: {
@@ -206,10 +247,10 @@ const en: Dictionary = {
   about: {
     metaTitle: 'About — Ioan-Codrut Lazaroiu',
     metaDescription:
-      'Energy infrastructure executive and independent advisor in Vienna. 20+ years across Europe, the Middle East, North and West Africa, and Central Asia.',
+      'Energy infrastructure executive, independent advisor and interim executive in Vienna. 20+ years across Europe, the Middle East, North and West Africa, and Central Asia.',
     eyebrow: 'About',
     h1: 'Ioan-Codrut Lazaroiu',
-    lede: 'Energy infrastructure executive and independent advisor based in Vienna. Researches how behaviour can be predicted in organisations and human-AI teams.',
+    lede: 'Energy infrastructure executive, independent advisor and interim executive based in Vienna. Researches how behaviour can be predicted in organisations and human-AI teams.',
     portraitAlt: 'Ioan-Codrut Lazaroiu',
     portraitCaption: 'Vienna, Austria',
     rows: [
@@ -251,6 +292,8 @@ const en: Dictionary = {
     h1: 'Contact',
     emailLabel: 'Email',
     linkedinLabel: 'LinkedIn',
+    interimLabel: 'Interim enquiry',
+    interimNote: 'Interim providers: profile and CV on request.',
   },
 };
 

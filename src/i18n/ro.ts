@@ -11,6 +11,7 @@ const ro: Dictionary = {
     'Viena, Austria. Solicitările scrise primesc răspuns în cel mult două zile lucrătoare. Este util să precizați cine sunteți, ce organizație reprezentați și decizia cu care vă confruntați.',
   nav: {
     advisory: 'Advisory',
+    interim: 'Interim',
     research: 'Cercetare',
     about: 'Profil',
     contact: 'Contact',
@@ -25,9 +26,8 @@ const ro: Dictionary = {
   home: {
     metaTitle: 'Ioan-Codrut Lazaroiu — Strategie, risc și capital pentru infrastructuri de neînlocuit',
     metaDescription:
-      'Consultant independent în infrastructură energetică și guvernanța riscului, Viena. Guvernanța riscului la nivel de întreprindere, integritatea activelor și strategie de infrastructură transfrontalieră.',
-    eyebrow: 'Consultanță independentă · Viena',
-    eyebrowShort: 'Consultanță independentă · Viena',
+      'Consultant independent în infrastructură energetică și executiv interimar, Viena. Guvernanța riscului la nivel de întreprindere, integritatea activelor și strategie de infrastructură transfrontalieră.',
+    eyebrow: 'Consultanță și mandate executive interimare · Viena',
     h1: 'Strategie, risc și capital pentru infrastructuri de neînlocuit.',
     h1Accent: 'infrastructuri de neînlocuit.',
     figures: [
@@ -41,7 +41,7 @@ const ro: Dictionary = {
       },
       { value: 'Europa · Orientul Mijlociu · Africa de Nord și de Vest · Asia Centrală', label: 'regiuni' },
     ],
-    lede: 'Guvernanța riscului la nivel de întreprindere, integritatea activelor și strategia infrastructurii transfrontaliere. Douăzeci de ani de execuție la nivel executiv în infrastructura energetică. Astăzi, consultanță pentru consilii de administrație și cercetare independentă.',
+    lede: 'Guvernanța riscului la nivel de întreprindere, integritatea activelor și strategia infrastructurii transfrontaliere. Douăzeci de ani de execuție la nivel executiv în infrastructura energetică. Astăzi, consultanță pentru consilii de administrație, mandate executive interimare și cercetare independentă.',
     pillars: [
       {
         num: '01',
@@ -52,13 +52,20 @@ const ro: Dictionary = {
       },
       {
         num: '02',
+        title: 'Interim',
+        text: 'Mandate executive în transformare, restructurare și schimbare organizațională. În rol, cu autoritate, pentru o perioadă definită.',
+        href: '/interim/',
+        cta: '→ /ro/interim',
+      },
+      {
+        num: '03',
         title: 'Cercetare',
         text: 'Lucrări de cercetare despre infrastructură, capital și risc, transformare și comportament în organizații și în echipele om–IA.',
         href: '/research/',
         cta: '→ /ro/research',
       },
       {
-        num: '03',
+        num: '04',
         title: 'Profil',
         text: 'Douăzeci de ani de execuție la nivel executiv în Europa, Orientul Mijlociu, Africa de Nord și de Vest și Asia Centrală.',
         href: '/about/',
@@ -106,6 +113,7 @@ const ro: Dictionary = {
     eyebrow: 'Advisory',
     h1: 'Advisory',
     lede: 'Mandate selectate, exclusiv pentru consiliile de administrație și echipele executive ale operatorilor, investitorilor și finanțatorilor din infrastructura energetică.',
+    interimPointer: 'Acolo unde mandatul cere pe cineva în rol, vedeți {interim}.',
     servicesLabel: 'Servicii',
     services: [
       {
@@ -140,6 +148,39 @@ const ro: Dictionary = {
       'Poziții senior la OMV, Wood Group, Nabucco și ILF Consulting Engineers.',
       'Mandate curente selectate: transformarea guvernanței la nivel de întreprindere și a riscului pentru un grup european de conducte transfrontaliere, alături de angajamente de consultanță în Orientul Mijlociu și Asia Centrală.',
     ],
+  },
+
+  interim: {
+    metaTitle: 'Interim — Ioan-Codrut Lazaroiu',
+    metaDescription:
+      'Mandate executive interimare în energie și infrastructură: transformare, restructurare, operațiuni și proiecte, risc și reziliență. Cu sediul la Viena.',
+    eyebrow: 'Interim',
+    h1: 'Interim',
+    lede: 'Mandate executive interimare pentru proprietari, consilii de administrație și investitori din energie și infrastructură. În rol, cu autoritate, pentru o perioadă definită.',
+    services: [
+      {
+        num: '01',
+        title: 'Executiv de transformare',
+        text: 'Conduce o schimbare la nivelul întregii companii, de la mandat până la predare: model operațional, organizare, guvernanță și biroul de program care le livrează.',
+      },
+      {
+        num: '02',
+        title: 'Restructurare și reorganizare',
+        text: 'Restructurarea operațională a unei companii sau a unei unități de afaceri: structură nouă, responsabilități clare, o bază de costuri mai redusă, executată împreună cu echipa de management existentă.',
+      },
+      {
+        num: '03',
+        title: 'Executiv pentru operațiuni și proiecte',
+        text: 'Conduce operațiunile, managementul activelor și proiectele de investiții pe durata unei tranziții: un post executiv vacant, o schimbare de acționar, o fuziune sau un carve-out.',
+      },
+      {
+        num: '04',
+        title: 'Executiv pentru risc și reziliență',
+        text: 'Construiește sau conduce managementul riscului la nivel de întreprindere, continuitatea activității și managementul crizelor la nivel executiv, în mai multe țări și cu mai multe autorități de reglementare.',
+      },
+    ],
+    triggersLabel: 'Declanșatori tipici',
+    triggers: 'Un post executiv vacant, un program de schimbare blocat, o schimbare de acționar, o fuziune sau un carve-out, urmările unui incident.',
   },
 
   research: {
@@ -203,10 +244,10 @@ const ro: Dictionary = {
   about: {
     metaTitle: 'Profil — Ioan-Codrut Lazaroiu',
     metaDescription:
-      'Executiv în infrastructura energetică și consultant independent la Viena. Peste 20 de ani în Europa, Orientul Mijlociu, Africa de Nord și de Vest și Asia Centrală.',
+      'Executiv în infrastructura energetică, consultant independent și executiv interimar la Viena. Peste 20 de ani în Europa, Orientul Mijlociu, Africa de Nord și de Vest și Asia Centrală.',
     eyebrow: 'Profil',
     h1: 'Ioan-Codrut Lazaroiu',
-    lede: 'Executiv în infrastructura energetică și consultant independent cu sediul la Viena. Cercetează cum poate fi prezis comportamentul în organizații și în echipele om–IA.',
+    lede: 'Executiv în infrastructura energetică, consultant independent și executiv interimar cu sediul la Viena. Cercetează cum poate fi prezis comportamentul în organizații și în echipele om–IA.',
     portraitAlt: 'Ioan-Codrut Lazaroiu',
     portraitCaption: 'Viena, Austria',
     rows: [
@@ -249,6 +290,8 @@ const ro: Dictionary = {
     h1: 'Contact',
     emailLabel: 'E-mail',
     linkedinLabel: 'LinkedIn',
+    interimLabel: 'Solicitare interim',
+    interimNote: 'Furnizori de interim management: profil și CV la cerere.',
   },
 };
 

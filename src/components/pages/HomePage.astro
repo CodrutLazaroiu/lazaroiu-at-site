@@ -28,7 +28,7 @@ const splitTitle = (title: string): [string, string] => {
   <AdvisoryFilm labels={t.film} />
   <div class="hero-veil" aria-hidden="true"></div>
   <div class="hero-content container">
-    <p class="label rise" style="--i:0"><span class="full">{t.home.eyebrow}</span><span class="short">{t.home.eyebrowShort}</span></p>
+    <p class="label rise" style="--i:0">{t.home.eyebrow}</p>
     <h1 class="rise" style="--i:1">{h1Lead}{accent && <em class="accent">{accent}</em>}</h1>
     <p class="lede rise" style="--i:2">{t.home.lede}</p>
     <p class="cta-row rise" style="--i:3">
@@ -59,7 +59,7 @@ const splitTitle = (title: string): [string, string] => {
   </ul>
 </section>
 
-<section class="pillars container" aria-label={`${t.nav.advisory} · ${t.nav.research} · ${t.nav.about}`}>
+<section class="pillars container" aria-label={`${t.nav.advisory} · ${t.nav.interim} · ${t.nav.research} · ${t.nav.about}`}>
   {
     t.home.pillars.map((pillar, i) => (
       <div class="card pillar reveal" data-tilt style={`--i:${i}`}>
@@ -216,9 +216,16 @@ const splitTitle = (title: string): [string, string] => {
   /* ---------- pillars ---------- */
   .pillars {
     display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 1.25rem;
     padding-block: 4rem 0;
+  }
+
+  /* Four cards: one row on desktop, two by two on tablet, one column on phones. Never an orphan. */
+  @media (max-width: 1100px) {
+    .pillars {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
   }
 
   .pillar {
