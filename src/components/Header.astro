@@ -9,7 +9,7 @@ interface Props {
   path: string;
   /** Locales in which this page exists. */
   alternates: string[];
-  active?: 'advisory' | 'research' | 'about' | 'contact';
+  active?: 'advisory' | 'interim' | 'research' | 'about' | 'contact';
 }
 
 const { locale, path, alternates, active } = Astro.props;
@@ -17,6 +17,7 @@ const t = getDict(locale);
 
 const items = [
   { key: 'advisory', label: t.nav.advisory, href: localePath(locale, '/advisory/') },
+  { key: 'interim', label: t.nav.interim, href: localePath(locale, '/interim/') },
   { key: 'research', label: t.nav.research, href: localePath(locale, '/research/') },
   { key: 'about', label: t.nav.about, href: localePath(locale, '/about/') },
   { key: 'contact', label: t.nav.contact, href: localePath(locale, '/contact/') },
@@ -108,14 +109,22 @@ const items = [
       align-items: flex-start;
     }
 
+    /* Five items do not fit one row on phones in most locales. Lay them out as inline text and
+       balance the lines, so the menu breaks 3 + 2 instead of leaving the last item on its own. */
     nav {
-      gap: 1.125rem;
-      flex-wrap: wrap;
+      display: block;
+      text-wrap: balance;
     }
 
     nav a {
+      display: inline-block;
+      margin-inline-end: 1.125rem;
       font-size: 0.6875rem;
       letter-spacing: 0.16em;
+    }
+
+    nav a:last-child {
+      margin-inline-end: 0;
     }
   }
 </style>

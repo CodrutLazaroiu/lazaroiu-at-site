@@ -1,5 +1,5 @@
 ---
-import { getDict } from '../../i18n';
+import { getDict, localePath } from '../../i18n';
 
 interface Props {
   locale: string;
@@ -7,12 +7,14 @@ interface Props {
 
 const { locale } = Astro.props;
 const t = getDict(locale);
+const [pointerBefore, pointerAfter = ''] = t.advisory.interimPointer.split('{interim}');
 ---
 
 <section class="head container">
   <p class="label rise" style="--i:0">{t.advisory.eyebrow}</p>
   <h1 class="rise" style="--i:1">{t.advisory.h1}</h1>
   <p class="lede rise" style="--i:2">{t.advisory.lede}</p>
+  <p class="pointer rise" style="--i:3">{pointerBefore}<a href={localePath(locale, '/interim/')}>{t.nav.interim}</a>{pointerAfter}</p>
 </section>
 
 <!-- The first service sits in the first viewport, so it enters with the CSS rise animation
@@ -55,6 +57,20 @@ const t = getDict(locale);
     color: var(--fg-muted);
     margin: 0;
     max-width: 40rem;
+  }
+
+  .pointer {
+    font-size: 0.9375rem;
+    line-height: 1.65;
+    color: var(--fg-muted);
+    margin: 0.75rem 0 0;
+    max-width: 40rem;
+  }
+
+  .pointer a {
+    color: var(--copper);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
   }
 
   .services {

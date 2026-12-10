@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+import InterimPage from '../../components/pages/InterimPage.astro';
+import { getDict } from '../../i18n';
+
+const locale = 'es';
+const t = getDict(locale);
+---
+
+<Base
+  locale={locale}
+  title={t.interim.metaTitle}
+  description={t.interim.metaDescription}
+  path="/interim/"
+  alternates={['en', 'de', 'it', 'ro', 'es', 'ar', 'ko']}
+  active="interim"
+>
+  <InterimPage locale={locale} />
+</Base>
+
+

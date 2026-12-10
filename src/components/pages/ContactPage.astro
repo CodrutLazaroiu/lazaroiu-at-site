@@ -1,6 +1,6 @@
 ---
 import { getDict } from '../../i18n';
-import { EMAIL, LINKEDIN_URL, CTA_MAILTO } from '../../config';
+import { EMAIL, LINKEDIN_URL, CTA_MAILTO, INTERIM_MAILTO } from '../../config';
 
 interface Props {
   locale: string;
@@ -22,10 +22,17 @@ const t = getDict(locale);
     <a class="value link-draw" href={CTA_MAILTO} data-umami-event="Contact Click">{EMAIL}</a>
   </div>
   <div class="row reveal" style="--i:1">
+    <p class="label">{t.contact.interimLabel}</p>
+    <div>
+      <a class="value link-draw" href={INTERIM_MAILTO} aria-label={`${t.contact.interimLabel}: ${EMAIL}`} data-umami-event="Contact Click">{EMAIL}</a>
+      <p class="note">{t.contact.interimNote}</p>
+    </div>
+  </div>
+  <div class="row reveal" style="--i:2">
     <p class="label">{t.contact.linkedinLabel}</p>
     <a class="value link-draw" href={LINKEDIN_URL} rel="me noopener" target="_blank" data-umami-event="LinkedIn Click">{t.contact.linkedinLabel} ↗</a>
   </div>
-  <p class="cta-row reveal" style="--i:2">
+  <p class="cta-row reveal" style="--i:3">
     <a class="btn btn--solid" data-magnetic href={CTA_MAILTO} data-umami-event="Contact Click">{t.ctaLabel} <span class="arrow" aria-hidden="true">→</span></a>
   </p>
 </section>
@@ -66,8 +73,15 @@ const t = getDict(locale);
     align-items: baseline;
   }
 
-  .row + .row {
+  .row:last-of-type {
     border-bottom: 1px solid var(--line-strong);
+  }
+
+  .note {
+    font-size: 0.875rem;
+    line-height: 1.6;
+    color: var(--fg-muted);
+    margin: 0.5rem 0 0;
   }
 
   .value {

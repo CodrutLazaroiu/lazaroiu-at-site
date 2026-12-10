@@ -15,6 +15,7 @@ const ko: Dictionary = {
     '오스트리아 빈. 서면 문의에는 영업일 기준 2일 이내에 답변드립니다. 귀하가 누구인지, 어느 조직을 대표하는지, 그리고 직면한 결정이 무엇인지 알려주시면 도움이 됩니다.',
   nav: {
     advisory: 'Advisory',
+    interim: 'Interim',
     research: '연구',
     about: '소개',
     contact: '연락처',
@@ -28,11 +29,11 @@ const ko: Dictionary = {
 
   home: {
     metaTitle: 'Ioan-Codrut Lazaroiu — 대체 불가능한 인프라를 위한 전략, 리스크, 자본',
-    metaDescription:
-      '오스트리아 빈의 독립 에너지 인프라·리스크 거버넌스 어드바이저. 전사적 리스크 거버넌스, 자산 건전성, 국경 간 인프라 전략.',
     // pending native review
-    eyebrow: '독립 자문 · 빈',
-    eyebrowShort: '독립 자문 · 빈',
+    metaDescription:
+      '오스트리아 빈의 독립 에너지 인프라 어드바이저이자 임시 임원. 전사적 리스크 거버넌스, 자산 건전성, 국경 간 인프라 전략.',
+    // pending native review
+    eyebrow: '자문 및 임시 임원 위임 · 빈',
     h1: '대체 불가능한 인프라를 위한 전략, 리스크, 자본.',
     // No h1Accent: in Korean word order "irreplaceable infrastructure" opens the sentence, so the headline stays plain.
     // pending native review
@@ -42,7 +43,7 @@ const ko: Dictionary = {
       { value: '유럽 · 중동 · 북·서아프리카 · 중앙아시아', label: '활동 지역' },
     ],
     // pending native review
-    lede: '전사적 리스크 거버넌스, 자산 건전성, 국경 간 인프라 전략. 에너지 인프라 분야 20년의 실행 경험. 현재는 이사회 자문과 독립 연구를 수행하고 있습니다.',
+    lede: '전사적 리스크 거버넌스, 자산 건전성, 국경 간 인프라 전략. 에너지 인프라 분야 20년의 실행 경험. 현재는 이사회 자문, 임시 임원 위임, 독립 연구를 수행하고 있습니다.',
     pillars: [
       {
         num: '01',
@@ -54,6 +55,14 @@ const ko: Dictionary = {
       },
       {
         num: '02',
+        title: 'Interim',
+        // pending native review
+        text: '전환, 구조 개편, 조직 변화 분야의 임원 위임. 직책을 맡아, 권한을 갖고, 정해진 기간 동안.',
+        href: '/interim/',
+        cta: '→ /ko/interim',
+      },
+      {
+        num: '03',
         title: '연구',
         // pending native review
         text: '인프라, 자본과 리스크, 전환, 그리고 조직과 인간-AI 팀의 행동에 관한 워킹 페이퍼.',
@@ -61,7 +70,7 @@ const ko: Dictionary = {
         cta: '→ /ko/research',
       },
       {
-        num: '03',
+        num: '04',
         title: '소개',
         text: '유럽, 중동, 북·서아프리카, 중앙아시아에 걸친 20년의 실행 경험.',
         href: '/about/',
@@ -110,6 +119,8 @@ const ko: Dictionary = {
     eyebrow: 'Advisory',
     h1: 'Advisory',
     lede: '에너지 인프라 운영사, 투자자, 대출기관의 이사회와 경영진만을 위한 엄선된 위임.',
+    // pending native review
+    interimPointer: '위임에 직책을 맡을 사람이 필요한 경우 {interim} 페이지를 참조하십시오.',
     servicesLabel: '서비스',
     services: [
       {
@@ -146,6 +157,40 @@ const ko: Dictionary = {
     ],
   },
 
+  // pending native review
+  interim: {
+    metaTitle: 'Interim — Ioan-Codrut Lazaroiu',
+    metaDescription:
+      '에너지 및 인프라 분야의 임시 임원 위임: 전환, 구조 개편, 운영 및 프로젝트, 리스크 및 회복탄력성. 오스트리아 빈 기반.',
+    eyebrow: 'Interim',
+    h1: 'Interim',
+    lede: '에너지 및 인프라 분야의 소유주, 이사회, 투자자를 위한 임시 임원 위임. 직책을 맡아, 권한을 갖고, 정해진 기간 동안.',
+    services: [
+      {
+        num: '01',
+        title: '전환 담당 임원',
+        text: '위임부터 인계까지 전사적 변화를 이끕니다: 운영 모델, 조직, 거버넌스, 그리고 이를 실행하는 프로그램 오피스.',
+      },
+      {
+        num: '02',
+        title: '구조 개편 및 조직 재편',
+        text: '기업 또는 사업부의 운영 구조 개편: 새로운 구조, 명확한 책임, 더 낮은 비용 기반을 기존 경영진과 함께 실행합니다.',
+      },
+      {
+        num: '03',
+        title: '운영 및 프로젝트 담당 임원',
+        text: '과도기 동안 운영, 자산 관리, 자본 프로젝트를 이끕니다: 임원 공석, 주주 변경, 합병 또는 카브아웃.',
+      },
+      {
+        num: '04',
+        title: '리스크 및 회복탄력성 담당 임원',
+        text: '여러 국가와 규제기관에 걸쳐 전사적 리스크 관리, 사업 연속성, 위기 관리를 임원급에서 구축하거나 이끕니다.',
+      },
+    ],
+    triggersLabel: '일반적인 계기',
+    triggers: '임원 공석, 정체된 변화 프로그램, 주주 변경, 합병 또는 카브아웃, 사고의 여파.',
+  },
+
   researchPdfLabels: ['논문 읽기 (PDF, 67쪽)', '논문 읽기 (PDF, 12쪽)', '논문 읽기 (PDF, 16쪽)'],
   researchSsrnRecordLabels: ['SSRN Abstract ID: 7427178', 'SSRN Abstract ID: 7193238', 'SSRN Abstract ID: 7211658'],
 
@@ -159,11 +204,11 @@ const ko: Dictionary = {
     metaTitle: '소개 — Ioan-Codrut Lazaroiu',
     metaDescription:
       // pending native review
-      '오스트리아 빈의 에너지 인프라 임원이자 독립 어드바이저. 유럽, 중동, 북·서아프리카, 중앙아시아에서 20년 이상의 경력.',
+      '오스트리아 빈의 에너지 인프라 임원, 독립 어드바이저이자 임시 임원. 유럽, 중동, 북·서아프리카, 중앙아시아에서 20년 이상의 경력.',
     eyebrow: '소개',
     h1: 'Ioan-Codrut Lazaroiu',
     // pending native review
-    lede: '오스트리아 빈에 기반을 둔 에너지 인프라 임원이자 독립 어드바이저. 조직과 인간-AI 팀에서 행동을 어떻게 예측할 수 있는지 연구합니다.',
+    lede: '오스트리아 빈에 기반을 둔 에너지 인프라 임원, 독립 어드바이저이자 임시 임원. 조직과 인간-AI 팀에서 행동을 어떻게 예측할 수 있는지 연구합니다.',
     portraitAlt: 'Ioan-Codrut Lazaroiu',
     portraitCaption: '오스트리아 빈',
     rows: [
@@ -207,6 +252,10 @@ const ko: Dictionary = {
     h1: '연락처',
     emailLabel: '이메일',
     linkedinLabel: 'LinkedIn',
+    // pending native review
+    interimLabel: '임시 임원 문의',
+    // pending native review
+    interimNote: '임시 경영 서비스 제공업체: 프로필과 이력서는 요청 시 제공합니다.',
   },
 };
 

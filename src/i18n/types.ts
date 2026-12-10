@@ -51,6 +51,7 @@ export interface Dictionary {
 
   nav: {
     advisory: string;
+    interim: string;
     research: string;
     about: string;
     contact: string;
@@ -65,8 +66,8 @@ export interface Dictionary {
   home: {
     metaTitle: string;
     metaDescription: string;
+    /** Hero label above the h1. One string for all widths. */
     eyebrow: string;
-    eyebrowShort: string;
     h1: string;
     /** Trailing part of h1 set as the italic accent; must match the end of h1 exactly. */
     h1Accent?: string;
@@ -92,10 +93,24 @@ export interface Dictionary {
     eyebrow: string;
     h1: string;
     lede: string;
+    /** Line under the intro. `{interim}` marks where the link to the Interim page goes. */
+    interimPointer: string;
     servicesLabel: string;
     services: Service[];
     trackRecordLabel: string;
     trackRecord: string[];
+  };
+
+  /** Interim page. Its track record reuses advisory.trackRecord (first two paragraphs). */
+  interim: {
+    metaTitle: string;
+    metaDescription: string;
+    eyebrow: string;
+    h1: string;
+    lede: string;
+    services: Service[];
+    triggersLabel: string;
+    triggers: string;
   };
 
   research?: {
@@ -137,5 +152,8 @@ export interface Dictionary {
     h1: string;
     emailLabel: string;
     linkedinLabel: string;
+    /** Label of the second email link, which opens the Interim enquiry template. */
+    interimLabel: string;
+    interimNote: string;
   };
 }

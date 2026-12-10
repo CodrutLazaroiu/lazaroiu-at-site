@@ -13,6 +13,7 @@ const es: Dictionary = {
     'Viena, Austria. Las consultas escritas se responden en un plazo de dos días laborables. Conviene indicar quién es usted, qué organización representa y la decisión a la que se enfrenta.',
   nav: {
     advisory: 'Advisory',
+    interim: 'Interim',
     research: 'Investigación',
     about: 'Perfil',
     contact: 'Contacto',
@@ -27,9 +28,8 @@ const es: Dictionary = {
   home: {
     metaTitle: 'Ioan-Codrut Lazaroiu — Estrategia, riesgo y capital para infraestructuras insustituibles',
     metaDescription:
-      'Asesor independiente en infraestructura energética y gobernanza del riesgo, Viena. Gobernanza del riesgo empresarial, integridad de activos y estrategia de infraestructura transfronteriza.',
-    eyebrow: 'Advisory independiente · Viena',
-    eyebrowShort: 'Advisory independiente · Viena',
+      'Asesor independiente en infraestructura energética y ejecutivo interino, Viena. Gobernanza del riesgo empresarial, integridad de activos y estrategia de infraestructura transfronteriza.',
+    eyebrow: 'Advisory y mandatos ejecutivos interinos · Viena',
     h1: 'Estrategia, riesgo y capital para infraestructuras insustituibles.',
     h1Accent: 'infraestructuras insustituibles.',
     figures: [
@@ -42,7 +42,7 @@ const es: Dictionary = {
       },
       { value: 'Europa · Oriente Medio · África del Norte y Occidental · Asia Central', label: 'regiones' },
     ],
-    lede: 'Gobernanza del riesgo empresarial, integridad de activos y estrategia de infraestructura transfronteriza. Veinte años de ejecución a nivel directivo en infraestructura energética. Hoy, asesoramiento a consejos de administración e investigación independiente.',
+    lede: 'Gobernanza del riesgo empresarial, integridad de activos y estrategia de infraestructura transfronteriza. Veinte años de ejecución a nivel directivo en infraestructura energética. Hoy, asesoramiento a consejos de administración, mandatos ejecutivos interinos e investigación independiente.',
     pillars: [
       {
         num: '01',
@@ -53,13 +53,20 @@ const es: Dictionary = {
       },
       {
         num: '02',
+        title: 'Interim',
+        text: 'Mandatos ejecutivos en transformación, reestructuración y cambio organizativo. En el cargo, con autoridad, durante un periodo definido.',
+        href: '/interim/',
+        cta: '→ /es/interim',
+      },
+      {
+        num: '03',
         title: 'Investigación',
         text: 'Working papers sobre infraestructura, capital y riesgo, transformación y comportamiento en organizaciones y equipos humano-IA.',
         href: '/research/',
         cta: '→ /es/research',
       },
       {
-        num: '03',
+        num: '04',
         title: 'Perfil',
         text: 'Veinte años de ejecución a nivel directivo en Europa, Oriente Medio, África del Norte y Occidental y Asia Central.',
         href: '/about/',
@@ -107,6 +114,7 @@ const es: Dictionary = {
     eyebrow: 'Advisory',
     h1: 'Advisory',
     lede: 'Mandatos seleccionados, exclusivamente para consejos de administración y equipos directivos de operadores, inversores y financiadores de infraestructuras energéticas.',
+    interimPointer: 'Cuando el mandato requiere a alguien en el cargo, véase {interim}.',
     servicesLabel: 'Servicios',
     services: [
       {
@@ -141,6 +149,39 @@ const es: Dictionary = {
       'Posiciones sénior en OMV, Wood Group, Nabucco e ILF Consulting Engineers.',
       'Mandatos actuales seleccionados: transformación de la gobernanza empresarial y del riesgo para un grupo europeo de pipelines transfronterizos, junto a mandatos de asesoramiento en Oriente Medio y Asia Central.',
     ],
+  },
+
+  interim: {
+    metaTitle: 'Interim — Ioan-Codrut Lazaroiu',
+    metaDescription:
+      'Mandatos ejecutivos interinos en energía e infraestructuras: transformación, reestructuración, operaciones y proyectos, riesgo y resiliencia. Con base en Viena.',
+    eyebrow: 'Interim',
+    h1: 'Interim',
+    lede: 'Mandatos ejecutivos interinos para propietarios, consejos de administración e inversores en energía e infraestructuras. En el cargo, con autoridad, durante un periodo definido.',
+    services: [
+      {
+        num: '01',
+        title: 'Ejecutivo de transformación',
+        text: 'Dirige un cambio a escala de toda la empresa, del mandato al traspaso: modelo operativo, organización, gobernanza y la oficina de programa que los lleva a cabo.',
+      },
+      {
+        num: '02',
+        title: 'Reestructuración y reorganización',
+        text: 'Reestructuración operativa de una empresa o unidad de negocio: nueva estructura, responsabilidades claras, una base de costes más baja, ejecutada con el equipo directivo existente.',
+      },
+      {
+        num: '03',
+        title: 'Ejecutivo de operaciones y proyectos',
+        text: 'Dirige las operaciones, la gestión de activos y los proyectos de inversión durante una transición: una vacante directiva, un cambio de accionista, una fusión o un carve-out.',
+      },
+      {
+        num: '04',
+        title: 'Ejecutivo de riesgo y resiliencia',
+        text: 'Construye o dirige la gestión del riesgo empresarial, la continuidad de negocio y la gestión de crisis a nivel directivo, a través de países y reguladores.',
+      },
+    ],
+    triggersLabel: 'Desencadenantes habituales',
+    triggers: 'Una vacante directiva, un programa de cambio estancado, un cambio de accionista, una fusión o un carve-out, las secuelas de un incidente.',
   },
 
   research: {
@@ -204,10 +245,10 @@ const es: Dictionary = {
   about: {
     metaTitle: 'Perfil — Ioan-Codrut Lazaroiu',
     metaDescription:
-      'Ejecutivo de infraestructura energética y asesor independiente en Viena. Más de 20 años en Europa, Oriente Medio, África del Norte y Occidental y Asia Central.',
+      'Ejecutivo de infraestructura energética, asesor independiente y ejecutivo interino en Viena. Más de 20 años en Europa, Oriente Medio, África del Norte y Occidental y Asia Central.',
     eyebrow: 'Perfil',
     h1: 'Ioan-Codrut Lazaroiu',
-    lede: 'Ejecutivo de infraestructura energética y asesor independiente con base en Viena. Investiga cómo puede predecirse el comportamiento en organizaciones y equipos humano-IA.',
+    lede: 'Ejecutivo de infraestructura energética, asesor independiente y ejecutivo interino con base en Viena. Investiga cómo puede predecirse el comportamiento en organizaciones y equipos humano-IA.',
     portraitAlt: 'Ioan-Codrut Lazaroiu',
     portraitCaption: 'Viena, Austria',
     rows: [
@@ -250,6 +291,8 @@ const es: Dictionary = {
     h1: 'Contacto',
     emailLabel: 'Correo electrónico',
     linkedinLabel: 'LinkedIn',
+    interimLabel: 'Consulta de interim',
+    interimNote: 'Proveedores de interim management: perfil y CV a petición.',
   },
 };
 

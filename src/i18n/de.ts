@@ -11,6 +11,7 @@ const de: Dictionary = {
     'Wien, Österreich. Schriftliche Anfragen werden innerhalb von zwei Werktagen beantwortet. Hilfreich ist, wer Sie sind, welche Organisation Sie vertreten und welche Entscheidung ansteht.',
   nav: {
     advisory: 'Advisory',
+    interim: 'Interim',
     research: 'Forschung',
     about: 'Profil',
     contact: 'Kontakt',
@@ -25,9 +26,8 @@ const de: Dictionary = {
   home: {
     metaTitle: 'Ioan-Codrut Lazaroiu — Strategie, Risiko und Kapital für unersetzliche Infrastruktur',
     metaDescription:
-      'Unabhängiger Berater für Energieinfrastruktur und Risk Governance, Wien. Enterprise Risk Governance, Asset Integrity und grenzüberschreitende Infrastrukturstrategie.',
-    eyebrow: 'Unabhängige Beratung · Wien',
-    eyebrowShort: 'Unabhängige Beratung · Wien',
+      'Unabhängiger Berater für Energieinfrastruktur und Interim-Executive, Wien. Enterprise Risk Governance, Asset Integrity und grenzüberschreitende Infrastrukturstrategie.',
+    eyebrow: 'Beratung und Interim-Mandate auf Executive-Ebene · Wien',
     h1: 'Strategie, Risiko und Kapital für unersetzliche Infrastruktur.',
     h1Accent: 'unersetzliche Infrastruktur.',
     figures: [
@@ -41,7 +41,7 @@ const de: Dictionary = {
       },
       { value: 'Europa · Naher Osten · Nord- und Westafrika · Zentralasien', label: 'Regionen' },
     ],
-    lede: 'Enterprise Risk Governance, Asset Integrity und grenzüberschreitende Infrastrukturstrategie. Zwanzig Jahre Executive-Erfahrung in der Energieinfrastruktur. Heute Beratung von Aufsichtsräten und Vorständen sowie unabhängige Forschung.',
+    lede: 'Enterprise Risk Governance, Asset Integrity und grenzüberschreitende Infrastrukturstrategie. Zwanzig Jahre Executive-Erfahrung in der Energieinfrastruktur. Heute Beratung von Aufsichtsräten und Vorständen, Interim-Mandate auf Executive-Ebene und unabhängige Forschung.',
     pillars: [
       {
         num: '01',
@@ -52,13 +52,20 @@ const de: Dictionary = {
       },
       {
         num: '02',
+        title: 'Interim',
+        text: 'Executive-Mandate in Transformation, Restrukturierung und organisatorischem Wandel. In der Rolle, mit Entscheidungsbefugnis, für einen definierten Zeitraum.',
+        href: '/interim/',
+        cta: '→ /de/interim',
+      },
+      {
+        num: '03',
         title: 'Forschung',
         text: 'Working Papers zu Infrastruktur, Kapital und Risiko, Transformation sowie Verhalten in Organisationen und Mensch-KI-Teams.',
         href: '/research/',
         cta: '→ /de/research',
       },
       {
-        num: '03',
+        num: '04',
         title: 'Profil',
         text: 'Zwanzig Jahre Umsetzungsverantwortung auf Führungsebene in Europa, dem Nahen Osten, Nord- und Westafrika und Zentralasien.',
         href: '/about/',
@@ -106,6 +113,7 @@ const de: Dictionary = {
     eyebrow: 'Advisory',
     h1: 'Advisory',
     lede: 'Ausgewählte Mandate, ausschließlich für Aufsichtsräte und Geschäftsleitungen von Energieinfrastruktur-Betreibern, Investoren und Kreditgebern.',
+    interimPointer: 'Wo das Mandat jemanden in der Rolle braucht, siehe {interim}.',
     servicesLabel: 'Leistungen',
     services: [
       {
@@ -140,6 +148,39 @@ const de: Dictionary = {
       'Senior-Positionen bei OMV, Wood Group, Nabucco und ILF Consulting Engineers.',
       'Ausgewählte aktuelle Mandate: Enterprise-Governance- und Risikotransformation für eine europäische grenzüberschreitende Pipelinegruppe, daneben Beratungsmandate im Nahen Osten und in Zentralasien.',
     ],
+  },
+
+  interim: {
+    metaTitle: 'Interim — Ioan-Codrut Lazaroiu',
+    metaDescription:
+      'Interim-Mandate auf Executive-Ebene in Energie und Infrastruktur: Transformation, Restrukturierung, Betrieb und Projekte, Risiko und Resilienz. Mit Sitz in Wien.',
+    eyebrow: 'Interim',
+    h1: 'Interim',
+    lede: 'Interim-Mandate auf Executive-Ebene für Eigentümer, Aufsichtsräte und Investoren in Energie und Infrastruktur. In der Rolle, mit Entscheidungsbefugnis, für einen definierten Zeitraum.',
+    services: [
+      {
+        num: '01',
+        title: 'Transformations-Executive',
+        text: 'Führt einen unternehmensweiten Wandel vom Mandat bis zur Übergabe: Operating Model, Organisation, Governance und das Programmbüro, das sie umsetzt.',
+      },
+      {
+        num: '02',
+        title: 'Restrukturierung und Reorganisation',
+        text: 'Operative Restrukturierung eines Unternehmens oder Geschäftsbereichs: neue Struktur, klare Verantwortlichkeiten, eine niedrigere Kostenbasis, umgesetzt mit dem bestehenden Managementteam.',
+      },
+      {
+        num: '03',
+        title: 'Executive für Betrieb und Projekte',
+        text: 'Führt Betrieb, Asset Management und Kapitalprojekte durch eine Übergangsphase: eine vakante Führungsposition, ein Eigentümerwechsel, eine Fusion oder ein Carve-out.',
+      },
+      {
+        num: '04',
+        title: 'Executive für Risiko und Resilienz',
+        text: 'Baut Enterprise Risk Management, Business Continuity Management und Krisenmanagement auf Executive-Ebene auf oder leitet sie, über Länder und Regulatoren hinweg.',
+      },
+    ],
+    triggersLabel: 'Typische Auslöser',
+    triggers: 'Eine vakante Führungsposition, ein festgefahrenes Veränderungsprogramm, ein Eigentümerwechsel, eine Fusion oder ein Carve-out, die Folgen eines Vorfalls.',
   },
 
   research: {
@@ -203,10 +244,10 @@ const de: Dictionary = {
   about: {
     metaTitle: 'Profil — Ioan-Codrut Lazaroiu',
     metaDescription:
-      'Executive in der Energieinfrastruktur und unabhängiger Berater in Wien. Über 20 Jahre in Europa, dem Nahen Osten, Nord- und Westafrika und Zentralasien.',
+      'Executive in der Energieinfrastruktur, unabhängiger Berater und Interim-Executive in Wien. Über 20 Jahre in Europa, dem Nahen Osten, Nord- und Westafrika und Zentralasien.',
     eyebrow: 'Profil',
     h1: 'Ioan-Codrut Lazaroiu',
-    lede: 'Executive in der Energieinfrastruktur und unabhängiger Berater mit Sitz in Wien. Forscht dazu, wie sich Verhalten in Organisationen und Mensch-KI-Teams vorhersagen lässt.',
+    lede: 'Executive in der Energieinfrastruktur, unabhängiger Berater und Interim-Executive mit Sitz in Wien. Forscht dazu, wie sich Verhalten in Organisationen und Mensch-KI-Teams vorhersagen lässt.',
     portraitAlt: 'Ioan-Codrut Lazaroiu',
     portraitCaption: 'Wien, Österreich',
     rows: [
@@ -249,6 +290,8 @@ const de: Dictionary = {
     h1: 'Kontakt',
     emailLabel: 'E-Mail',
     linkedinLabel: 'LinkedIn',
+    interimLabel: 'Interim-Anfrage',
+    interimNote: 'Interim-Provider: Profil und Lebenslauf auf Anfrage.',
   },
 };
 
